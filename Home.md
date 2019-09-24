@@ -1,6 +1,6 @@
 Welcome to the MOjI-lab-Core-Server wiki!
 
-baseurl : bghgu.tk:8080/api/
+baseurl : bghgu.tk:8080/
 
 기능명세서
 
