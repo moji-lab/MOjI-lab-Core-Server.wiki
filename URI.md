@@ -2,17 +2,18 @@
 
 ## USERS
 
-| 메소드 | 경로                        | 설명            | 인증 |
-| ------ | --------------------------- | --------------- | ---- |
-| POST   | /login                      | 로그인          | X    |
-| POST   | /users                      | 회원가입        | X    |
-| GET    | /users/check?email={email}  | 이메일 체크     | X    |
-| GET    | ~~/users/{userIdx}~~/mypage | 마이페이지 조회 | O    |
-|        |                             |                 |      |
-|        |                             |                 |      |
-|        |                             |                 |      |
-|        |                             |                 |      |
-|        |                             |                 |      |
+| 메소드 | 경로                                  | 설명            | 인증 |
+| ------ | --------------------------------------| --------------- | ---- |
+| POST   | /login                                | 로그인          | X    |
+| POST   | /users                                | 회원가입        | X    |
+| GET    | /users/email/check?email={email}      | 이메일 체크     | X    |
+| GET    | /users/nick/check?nickName={nickName} | 닉네임 체크     | X    |
+| GET    | ~~/users/{userIdx}~~/mypage           | 마이페이지 조회 | O    |
+|        |                                       |                 |      |
+|        |                                       |                 |      |
+|        |                                       |                 |      |
+|        |                                       |                 |      |
+|        |                                       |                 |      |
 
 ## ALARMS
 
