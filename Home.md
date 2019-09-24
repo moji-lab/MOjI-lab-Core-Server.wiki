@@ -1,6 +1,10 @@
 Welcome to the MOjI-lab-Core-Server wiki!
 
+baseurl : bghgu.tk:8080/api/
+
 기능명세서
+
+ - [`/*` - 회원가입, 로그인, 이메일 체크](auth)
 
 * 회원
   * [로그인](로그인)
